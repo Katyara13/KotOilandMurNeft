@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дизельное топливо и бензин оптом с доставкой — КотОйл&МурНефть</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="logo">КотОйл&МурНефть</div>
+    <input id="menu-toggle" type="checkbox">
+    <label class="menu-button-container" for="menu-toggle"><div class="menu-button"></div></label>
+    <ul class="menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="oils.html">Моторные масла</a></li>
+      <li><a href="fuel.html" class="active">Дизельное топливо</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Дизельное топливо и бензин оптом с доставкой</h1>
+
+    <section class="text-block">
+      <h2>Оперативная доставка светлых нефтепродуктов бензовозами</h2>
+      <p>Поставляем дизельное топливо (летнее, межсезонное, зимнее) и автомобильные бензины АИ-92, АИ-95 напрямую с нефтебаз от 1000 литров. Все бензовозы оборудованы счетчиками и длинными рукавами для заправки техники прямо на вашем объекте.</p>
+    </section>
+
+    <div class="cards">
+      <div class="card">
+        <img src="img/dt z.png">
+        <h3>Дизельное топливо Зимнее (ДТ-З-К5)</h3>
+        <p>Температура фильтруемости до -32°C. Стабильный запуск в морозы.</p>
+        <div class="price">68,90 ₽ / л</div>
+        <button class="btn" onclick="openModal('Дизельное топливо Зимнее')">Заказать</button>
+      </div>
+
+      <div class="card">
+        <img src="img/ai 92.png">
+        <h3>Бензин автомобильный АИ-92-К5</h3>
+        <p>Соответствует ГОСТ. Отгрузка бензовозами от 1000 литров.</p>
+        <div class="price">53,40 ₽ / л</div>
+        <button class="btn" onclick="openModal('Бензин АИ-92-К5')">Заказать</button>
+      </div>
+
+      <div class="card">
+        <img src="img/ai 95.png">
+        <h3>Бензин автомобильный АИ-95-К5</h3>
+        <p>Высокооктановое топливо Евро-5 для коммерческих автопарков.</p>
+        <div class="price">58,10 ₽ / л</div>
+        <button class="btn" onclick="openModal('Бензин АИ-95-К5')">Заказать</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="formStep">
+        <h3>Оформить заказ</h3>
+        <form onsubmit="sendForm(event)">
+          <input type="text" id="itemInput" readonly>
+          <input type="text" required placeholder="Ваше имя">
+          <input type="tel" required placeholder="Телефон">
+          <button type="submit" class="btn">Отправить</button>
+        </form>
+      </div>
+      <div id="catStep" class="cat-popup" style="display: none;">
+        <img src="img/kit.png" class="cat-img" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%; margin: 10px auto 15px; display: block; border: 4px solid #dd6b20;">
+        <h3>Заявка принята!</h3>
+        <p id="catText">Спасибо, что выбрали нас. Наш пушистый менеджер уже бежит всё оформлять! 🐾</p>
+        <button class="btn" onclick="closeModal()">Мяу, спасибо!</button>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>&copy; 2026 Онлайн-магазин ГСМ «КотОйл&МурНефть»</footer>
+  <script src="script.js"></script>
+</body>
+</html>

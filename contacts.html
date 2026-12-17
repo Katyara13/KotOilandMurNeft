@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты и условия доставки ГСМ — КотОйл&МурНефть</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="logo">КотОйл&МурНефть ГСМ</div>
+    <input id="menu-toggle" type="checkbox">
+    <label class="menu-button-container" for="menu-toggle"><div class="menu-button"></div></label>
+    <ul class="menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="oils.html">Моторные масла</a></li>
+      <li><a href="fuel.html">Дизельное топливо</a></li>
+      <li><a href="contacts.html" class="active">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Контакты и условия доставки</h1>
+
+    <section class="text-block">
+      <h2>Отдел оптовых и розничных продаж</h2>
+      <p><strong>Адрес нефтебазы и склада:</strong> г. Нижний Новгород, Московское шоссе, д. 105, корп. 2</p>
+      <p><strong>Телефон:</strong> +7 (831) 200-45-67</p>
+      <p><strong>Email:</strong> sales@neftesnab-gsm.ru</p>
+      <p><strong>Режим работы:</strong> Пн–Пт с 08:00 до 19:00</p>
+      <br>
+      <button class="btn" style="max-width: 250px;" onclick="openModal('Обратный звонок менеджера')">Заказать звонок</button>
+    </section>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Самовывоз со склада</h3>
+        <p>Отгрузка масел и смазок в день оплаты. Бесплатная погрузка вилочным погрузчиком.</p>
+      </div>
+
+      <div class="card">
+        <h3>Доставка бензовозами</h3>
+        <p>Доставляем топливо от 1000 литров по городу и области. Машины оснащены счетчиками.</p>
+      </div>
+
+      <div class="card">
+        <h3>Работа с НДС</h3>
+        <p>Предоставляем полный пакет закрывающих документов и паспорта качества на каждую партию.</p>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="formStep">
+        <h3>Заказать звонок</h3>
+        <form onsubmit="sendForm(event)">
+          <input type="text" id="itemInput" readonly>
+          <input type="text" required placeholder="Ваше имя">
+          <input type="tel" required placeholder="Телефон">
+          <button type="submit" class="btn">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>&copy; 2026 Онлайн-магазин ГСМ «КотОйл&МурНефть»</footer>
+  <script src="script.js"></script>
+</body>
+</html>

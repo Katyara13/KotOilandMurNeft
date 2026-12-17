@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продажа ГСМ оптом и в розницу — КотОйл&МурНефть</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="logo">КотОйл&МурНефть</div>
+    <input id="menu-toggle" type="checkbox">
+    <label class="menu-button-container" for="menu-toggle"><div class="menu-button"></div></label>
+    <ul class="menu">
+      <li><a href="index.html" class="active">Главная</a></li>
+      <li><a href="oils.html">Моторные масла</a></li>
+      <li><a href="fuel.html">Дизельное топливо</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Продажа горюче-смазочных материалов (ГСМ)</h1>
+    <div class="carousel">
+      <div class="slide active" style="background-image: url('img/img2.png');">
+        <div class="slide-text">
+          <h3>Дизельное топливо оптом</h3>
+          <p>Доставка от 1000 литров по городу и области.</p>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('img/img1.png');">
+        <div class="slide-text">
+          <h3>Моторные масла в бочках и канистрах</h3>
+          <p>Оригинальная продукция для грузовой и легковой техники.</p>
+        </div>
+      </div>
+      <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+    <section class="text-block">
+      <h2>Поставки нефтепродуктов для предприятий и частных лиц</h2>
+      <p>Компания «КотОйл&МурНефть» занимается оптовой и розничной продажей горюче-смазочных материалов.</p>
+      <p>Вся продукция сертифицирована и соответствует ГОСТ. Отгрузка осуществляется в день оплаты.</p>
+    </section>
+
+    <h2>Популярные товары</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/b95.png">
+        <h3>Бензин АИ-95</h3>
+        <p>Высокооктановое топливо с улучшенными моющими свойствами</p>
+        <div class="price">79,50 ₽ / л</div>
+        <button class="btn" onclick="openModal('Дизельное топливо ЕВРО-5')">Заказать</button>
+      </div>
+
+        <div class="card">
+        <img src="img/dt.png">
+        <h3>Дизельное топливо ЕВРО-5</h3>
+        <p>Очищенное топливо с низким содержанием серы для коммерческого транспорта и спецтехники</p>
+        <div class="price">81,50 ₽ / л</div>
+        <button class="btn" onclick="openModal('Дизельное топливо ЕВРО-5')">Заказать</button>
+      </div>
+
+      <div class="card">
+        <img src="img/ker.png">
+        <h3>Керосин технический</h3>
+        <p>Очищенный нефтепродукт для отопительных и осветительных приборов, промывки деталей</p>
+        <div class="price">65 ₽ / л</div>
+        <button class="btn" onclick="openModal('Дизельное топливо ЕВРО-5')">Заказать</button>
+      </div>
+
+        <div class="card">
+        <img src="img/antifr.png">
+        <h3>Антифриз G12+</h3>
+        <p>Готовая охлаждающая жидкость на основе этиленгликоля с карбоксилатными присадками</p>
+        <div class="price">400 ₽</div>
+        <button class="btn" onclick="openModal('Дизельное топливо ЕВРО-5')">Заказать</button>
+      </div>
+
+      <div class="card">
+        <img src="img/oil.png">
+        <h3>Моторное масло (не для готовки)</h3>
+        <p>Всесезонное масло с усиленным пакетом присадок для бензиновых и дизельных двигателей</p>
+        <div class="price">700 ₽</div>
+        <button class="btn" onclick="openModal('Моторное масло 10W-40')">Заказать</button>
+      </div>
+
+      <div class="card">
+        <img src="img/tormoz.png">
+        <h3>Тормозная жидкость DOT-4</h3>
+        <p>ВСинтетическая жидкость с высокой температурой кипения для гидравлических тормозных систем и сцеплений</p>
+        <div class="price">500 ₽</div>
+        <button class="btn" onclick="openModal('Смазка Литол-24')">Заказать</button>
+      </div>
+    </div>
+  </main>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div id="formStep">
+      <h3>Оформить заказ</h3>
+      <form onsubmit="sendForm(event)">
+        <input type="text" id="itemInput" readonly>
+        <input type="text" required placeholder="Ваше имя">
+        <input type="tel" required placeholder="Телефон">
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </div>
+    <div id="catStep" class="cat-popup" style="display: none;">
+      <img src="img/kit.png" class="cat-img">
+      <h3>Заявка принята!</h3>
+      <p id="catText">Спасибо, что выбрали нас. Наш пушистый менеджер уже бежит всё оформлять! 🐾</p>
+      <button class="btn" onclick="closeModal()">Мяу, спасибо!</button>
+    </div>
+  </div>
+</div>
+
+  <footer>&copy; 2026 Онлайн-магазин ГСМ «КотОйл&МурНефть»</footer>
+  <script src="script.js"></script>
+</body>
+</html>

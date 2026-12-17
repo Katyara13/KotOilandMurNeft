@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Купить моторные масла оптом — КотОйл&МурНефть</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="logo">КотОйл&МурНефть</div>
+    <input id="menu-toggle" type="checkbox">
+    <label class="menu-button-container" for="menu-toggle"><div class="menu-button"></div></label>
+    <ul class="menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="oils.html" class="active">Моторные масла</a></li>
+      <li><a href="fuel.html">Дизельное топливо</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Моторные и гидравлические масла</h1>
+    <section class="text-block">
+      <h2>Подбор масел для легковой и грузовой техники</h2>
+      <p>Поставляем синтетические, полусинтетические и минеральные масла в канистрах по 20 литров и бочках по 205 литров. В наличии моторные, трансмиссионные и гидравлические жидкости.</p>
+    </section>
+
+    <div class="cards">
+      <div class="card">
+        <img src="img/5w-40.jpg">
+        <h3>Масло синтетика 5W-40 (20 л)</h3>
+        <p>Для современных бензиновых и дизельных двигателей.</p>
+        <div class="price">29 900 ₽</div>
+        <button class="btn" onclick="openModal('Масло 5W-40 (20 л)')">Заказать</button>
+      </div>
+
+      <div class="card">
+        <img src="img/вмгз.jpg">
+        <h3>Гидравлическое масло ВМГЗ (20 л)</h3>
+        <p>Всесезонное масло для гидросистем экскаваторов и погрузчиков.</p>
+        <div class="price">7 500 ₽</div>
+        <button class="btn" onclick="openModal('Масло ВМГЗ (205 л)')">Заказать</button>
+      </div>
+
+      <div class="card">
+        <img src="img/75w-90.jpg">
+        <h3>Трансмиссионное 75W-90 (20 л)</h3>
+        <p>Для механических коробок передач и мостов.</p>
+        <div class="price">13 800 ₽</div>
+        <button class="btn" onclick="openModal('Масло 75W-90 (20 л)')">Заказать</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="formStep">
+        <h3>Оформить заказ</h3>
+        <form onsubmit="sendForm(event)">
+          <input type="text" id="itemInput" readonly>
+          <input type="text" required placeholder="Ваше имя">
+          <input type="tel" required placeholder="Телефон">
+          <button type="submit" class="btn">Отправить</button>
+        </form>
+      </div>
+      <div id="catStep" class="cat-popup" style="display: none;">
+        <img src="img/kit.png" class="cat-img">
+        <h3>Заявка принята!</h3>
+        <p id="catText">Спасибо, что выбрали нас. Наш пушистый менеджер уже бежит всё оформлять! 🐾</p>
+        <button class="btn" onclick="closeModal()">Мяу, спасибо!</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>&copy; 2026 Онлайн-магазин ГСМ «КотОйл&МурНефть»</footer>
+  <script src="script.js"></script>
+</body>
+</html>
